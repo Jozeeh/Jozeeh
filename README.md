@@ -1,12 +1,10 @@
-# 💫 About Me:
+<h1 align="center">💫 About Me:</h1>
 Hi 👋! My name is José
 
-## 🌐 Socials:
+<h2 align="center">🌐 Socials:</h2>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-mejia-65b581319/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:josemejia.cto@gmail.com)
 
-## Some projects ⚙️
-
----
+<h2 align="center">Some projects ⚙️</h2>
 
 - 🤖 [BetterBot](https://github.com/Jozeeh/BetterBot) All-in-one Discord bot with a web management dashboard.
 - 🎛️ [cubedeck](https://github.com/Jozeeh/cubedeck) Local Minecraft server launcher written in Rust with a native GPUI interface.
@@ -20,9 +18,7 @@ Hi 👋! My name is José
 - ☕ [Guia--1-Java](https://github.com/Jozeeh/Guia--1-Java) Software engineering techniques assignment in Java.
 - 📋 [Visius](https://github.com/Jozeeh/Visius) Task manager for companies with roles, history and PDF reports.
 
-## 🌱 Skills
-
----
+<h2 align="center">🌱 Skills</h2>
 
 <h3 align="center">💻 Programming languages</h3>
 <p align="center">
@@ -69,7 +65,7 @@ Hi 👋! My name is José
 <img src="https://img.shields.io/badge/Networking-1BA0D7?style=flat&logo=cisco&logoColor=white" alt="Networking" />
 </p>
 
-# 📊 GitHub Stats:
+<h2 align="center">📊 GitHub Stats:</h2>
 ![](https://github-readme-stats.shion.dev/api?username=Jozeeh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Jozeeh&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jozeeh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
