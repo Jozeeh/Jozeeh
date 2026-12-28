@@ -17,7 +17,6 @@ Hi 👋! My name is José
 - 🗣️ [Traductor](https://github.com/Jozeeh/Traductor) Vue.js translation site with an online dictionary.
 - 🍽️ [EasyOrden-Restaurante](https://github.com/Jozeeh/EasyOrden-Restaurante) QR-based restaurant order management, restaurant side.
 - 📱 [EasyOrden-Cliente](https://github.com/Jozeeh/EasyOrden-Cliente) QR-based restaurant ordering, customer side.
-- ☕ [Guia--1-Java](https://github.com/Jozeeh/Guia--1-Java) Software engineering techniques assignment in Java.
 - 📋 [Visius](https://github.com/Jozeeh/Visius) Task manager for companies with roles, history and PDF reports.
 
 <h2 align="center">🌱 Skills</h2>
