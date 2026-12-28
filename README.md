@@ -1,7 +1,9 @@
 <h1 align="center">💫 About Me:</h1>
+
 Hi 👋! My name is José
 
 <h2 align="center">🌐 Socials:</h2>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-mejia-65b581319/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:josemejia.cto@gmail.com)
 
 <h2 align="center">Some projects ⚙️</h2>
@@ -21,6 +23,7 @@ Hi 👋! My name is José
 <h2 align="center">🌱 Skills</h2>
 
 <h3 align="center">💻 Programming languages</h3>
+
 <p align="center">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -33,6 +36,7 @@ Hi 👋! My name is José
 </p>
 
 <h3 align="center">📚 Frameworks and Libraries</h3>
+
 <p align="center">
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" alt="Vue.js" />
@@ -45,6 +49,7 @@ Hi 👋! My name is José
 </p>
 
 <h3 align="center">🗄️ Databases</h3>
+
 <p align="center">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
@@ -53,6 +58,7 @@ Hi 👋! My name is José
 </p>
 
 <h3 align="center">⚙️ Software</h3>
+
 <p align="center">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
@@ -66,6 +72,7 @@ Hi 👋! My name is José
 </p>
 
 <h2 align="center">📊 GitHub Stats:</h2>
+
 ![](https://github-readme-stats.shion.dev/api?username=Jozeeh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Jozeeh&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jozeeh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
